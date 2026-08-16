@@ -1,1 +1,39 @@
-f
+body {
+    font-family: Arial, sans-serif;
+    background: #111;
+    color: white;
+    margin: 0;
+}
+.container {
+    max-width: 600px;
+    margin: 80px auto;
+    padding: 30px;
+    background: #1c1c1c;
+    border-radius: 15px;
+}
+h1, p { text-align: center; }
+p { color: #aaa; }
+form { margin-top: 30px; }
+label { display: block; margin-top: 20px; margin-bottom: 8px; }
+input, textarea {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 12px;
+    border-radius: 8px;
+    border: none;
+}
+textarea { height: 100px; }
+button, .login-button {
+    display: block;
+    width: 100%;
+    box-sizing: border-box;
+    margin-top: 20px;
+    padding: 14px;
+    border: none;
+    border-radius: 8px;
+    background: #fe2c55;
+    color: white;
+    text-align: center;
+    text-decoration: none;
+    cursor: pointer;
+}
