@@ -1,1 +1,23 @@
-d
+<!DOCTYPE html>
+<html lang="az">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TikTok Video Upload</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<div class="container">
+    <h1>TikTok Video Upload</h1>
+    <p>TikTok hesabını qoş və videonu yüklə.</p>
+    <a href="/login" class="login-button">TikTok hesabını qoş</a>
+    <form action="/upload" method="POST" enctype="multipart/form-data">
+        <label>Video seç:</label>
+        <input type="file" name="video" accept="video/mp4,video/quicktime,video/webm" required>
+        <label>Caption:</label>
+        <textarea name="caption" placeholder="Videonun açıqlamasını yaz..."></textarea>
+        <button type="submit">TikTok-a göndər</button>
+    </form>
+</div>
+</body>
+</html>
